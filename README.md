@@ -27,6 +27,10 @@ Now I build networking tools and design their interfaces. One question runs thro
 <td align="center" width="74"><a href="https://github.com/Zichao-xu/Iris"><picture><img src="https://raw.githubusercontent.com/Zichao-xu/Iris/main/docs/Iris-Black.png" alt="Iris" width="48"></picture></a></td>
 <td><a href="https://github.com/Zichao-xu/Iris"><strong>Iris</strong></a> &nbsp; Play unencrypted Blu-rays with their original menus on Mac and iPhone.<br><sub><a href="https://github.com/Zichao-xu/Iris/blob/main/docs/iphone-menu.png">iPhone menu</a> · <a href="https://github.com/Zichao-xu/Iris/blob/main/docs/showcase.png">Mac player</a></sub></td>
 </tr>
+<tr>
+<td align="center" width="74"><a href="https://github.com/Zichao-xu/ADAM"><picture><img src="https://raw.githubusercontent.com/Zichao-xu/ADAM/main/branding/ADAM.svg" alt="ADAM" width="48"></picture></a></td>
+<td><a href="https://github.com/Zichao-xu/ADAM"><strong>ADAM</strong></a> &nbsp; Research notes on iOS internals and Apple silicon.<br><sub><em>The first act of free will.</em> · 自由意志的第一次行使。</sub></td>
+</tr>
 </table>
 
 ### Interface studies
