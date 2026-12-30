@@ -4,6 +4,8 @@ I studied sculpture at Lu Xun Academy of Fine Arts. I still watch animation fram
 
 Now I build networking tools and design their interfaces. One question runs through my work. **How much can one person do with a group of machines they control?**
 
+[founder@nerv.uno](mailto:founder@nerv.uno)
+
 ### Selected work
 
 <table>
